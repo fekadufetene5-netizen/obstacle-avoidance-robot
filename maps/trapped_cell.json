@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "start": [
+    0,
+    0,
+    90
+  ],
+  "obstacles": [
+    {
+      "type": "rect",
+      "x": -52.0,
+      "y": 0.0,
+      "width": 14.0,
+      "height": 104.0
+    },
+    {
+      "type": "rect",
+      "x": 52.0,
+      "y": 0.0,
+      "width": 14.0,
+      "height": 104.0
+    },
+    {
+      "type": "rect",
+      "x": 0.0,
+      "y": 52.0,
+      "width": 104.0,
+      "height": 14.0
+    },
+    {
+      "type": "rect",
+      "x": 0.0,
+      "y": -52.0,
+      "width": 104.0,
+      "height": 14.0
+    }
+  ]
+}
